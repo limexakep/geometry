@@ -16,7 +16,7 @@ public class Circle extends Shape {
 
     @Override
     public double calculatePerimeter() {
-        return 2 * Math.PI * radius;
+        return Math.PI * radius * 2;
     }
 
 }
